@@ -1,0 +1,11 @@
+# Velike audio i model datoteke
+*.wav
+*.mp3
+*.pth
+*.pt
+*.tar
+*.zip
+tts_synthesized/
+govornik_vits_spremno/
+__pycache__/
+.ipynb_checkpoints/
