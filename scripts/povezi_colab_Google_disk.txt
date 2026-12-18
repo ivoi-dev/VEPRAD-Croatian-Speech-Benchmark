@@ -1,0 +1,5 @@
+from google.colab import drive
+drive.mount('/content/drive')
+
+!pip install -q coqui-tts
+!unzip -oq /content/drive/MyDrive/govornik_vits_spremno.zip -d /content/
